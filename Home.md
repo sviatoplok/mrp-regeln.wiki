@@ -1,5 +1,5 @@
-Hier sollten wir die Regeln, die bisher unter code bgelegt waren übertragen.
+Hierher sollten wir die Regeln, die bisher unter `code` abgelegt waren, übertragen.
 
 Probehalber gibt es schon einen Eintrag, zum Evaluieren.
 
-Die Einträge finden sich **rechts** unter Pages -->
+Die Einträge finden sich **rechts** unter `Pages` -->
