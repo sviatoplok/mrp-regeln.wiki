@@ -2,12 +2,12 @@
 
 Die **normale Form** einer Ah. E. unter einem erhaltenen Protokoll besteht aus vier Teilen:
 
-**Text/Unterschrift/Ort/Datum **(Monatsname ausgeschrieben).
+**Text/Unterschrift/Ort/Datum** (Monatsname ausgeschrieben).
 
 und sieht folgendermaßen aus:
 > Ah. E. Ich habe den Inhalt dieses Protokolles zur Kenntnis genommen. Franz Joseph. Wien, 22. März 1879.
 
-Dabei gilt es zu berücksichtigen, dass wir nach den Regeln unserer Edition den** Lautbestand erhalten**, wir also unterscheiden, ob es "Protokolles" oder "Protokolls" heißt.
+Dabei gilt es zu berücksichtigen, dass wir nach den Regeln unserer Edition den **Lautbestand erhalten**, wir also unterscheiden, ob es "Protokolles" oder "Protokolls" heißt.
 
 Haben wir **nur Tagesordnungen**, ergänzen wir die Ah. E. aus dem Protokollbuch. Die Äußere Form sieht gleich aus, nur steht die Unterschrift in [eckigen Klammern]:
 > Ah. E. Ich habe den Inhalt dieses Protokolles zur Kenntnis genommen. [Franz Joseph.] Wien, 22. März 1879.
