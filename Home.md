@@ -1,4 +1,4 @@
-# Das MRP Regeln WIKI
+# Willkommen beim MRP-Regeln-WiKi
 
 Hierher sollten wir die Regeln, die bisher unter `code` abgelegt waren, übertragen.
 
