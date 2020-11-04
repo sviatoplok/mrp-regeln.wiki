@@ -1,1 +1,1 @@
-wosu ist denn der da?
+Da oben sind die ganzen Regeln zu finden ^
