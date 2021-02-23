@@ -6,6 +6,10 @@ Also z. B. wird in Wiener Städtische Versicherung Wien nicht als Ort ausgezeich
 
 EBENSO werden in Bahnlinien die ON nicht als ON ausgezeichnet wie etwa in der Lokalbahn Petrowitz – Karwin weder Petrowitz noch Karwin augezeichnet bzw. indiziert werden.
 
+## Ereignisse
+
+wenn wir Ereignisse indizieren müssen, wie es im Falle etwas des Wiener Kongresses unumgänglich erscheint, zeichnen wir mit der (provisorischen) Institution UNDEF EVENT aus.
+
 ## Zeitangaben
 
 1) Wenn im Text eine Zeitangabe wie etwa "vorgestern" auftaucht, bei der das Kalenderdatum ermittelt werden kann, wird händisch das Datum im ISO-Format in doppelten geschweiften Klammern eingefügt, um es später strukturiert verwenden zu können:
