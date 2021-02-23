@@ -34,3 +34,13 @@ Mischung von
 1b) und 2c) RS. fehlt teilweise. Abschrift v. Tagesordnungspunkt II u. III, Abschriften ČSR, AVA. Ministerratsprotokolle, Karton 38. 
   Nr. 242	Ministerrat, Wien, 17. August 1918
  2b) und 2b) RS. fehlt. Abschrift des Tagesordnungspunktes I und Ministerratsvortrag zum Tagesordnungspunkt V, FA. Präs., FM., Bücher 66 alt (Vorträge für den Ministerrat 1916). 
+
+
+## Zitat für Abschriften
+
+tschechische: *RS. fehlt. Abschrift v. Tagesordnungspunkt I, VII u. XVI*, Abschriften ČSR, Ava. Ministerratsprotokolle, Karton 38.  
+(wobei wir auf evtl. Umschachtelung von Karton 38 achten müssen)
+
+Abschriften Alexy
+
+beglaubigte Abschrift
