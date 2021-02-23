@@ -2,7 +2,7 @@
 ### Formale Gestaltung der PROTOKOLLTEXTE (z. T. Brandakten) der Edition
 ### „Die Protokolle des österreichischen (cisleithanischen) Ministerrates 1867–1918“
 
-## 1. 
+## 1. Grundlage
 Den Protokolltexten liegen die im Bestand Ministerratsprotokolle des AVA. erhaltenen Brandakten zugrunde, ergänzt nach den beglaubigten Abschriften, die im Archiv in den Jahren 1928 ff. aus den Brandakten angefertigt wurden, und nach weiteren allfälligen Abschriften. Die formale Gestaltung der Kopfregesten und der Texte richtet sich nach der 1. Serie ÖMR, jedoch nach der neuen Rechtschreibung. Zu beachten ist:
 	Kopfregest sowie Datum und Wortlaut der Ah. Entschließung werden, sofern sie im erhaltenen Text fehlen, vom Bandbearbeiter aus dem Protokollbuch der Kabinettskanzlei ergänzt.
 	Beilagen zu den Protokollen werden nicht transkribiert, aber im textkritischen Apparat angemerkt. Eine allfällige Edition von Beilagen richtet sich nach ihrer inhaltlichen Bedeutung.
