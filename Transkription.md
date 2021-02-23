@@ -1,4 +1,4 @@
-# Transkriptionsrichtlinien (1.3)
+# Transkriptionsrichtlinien
 
 ## 1.	Normalisierung der Orthographie: 
 Transkription nach den Regeln der aktuell gültigen deutschen Rechtschreibung, sofern Abweichungen in der Vorlage nicht hörbar sind (also Tat statt That). Dies betrifft u. a. die korrekte, heute gültige Groß- und Kleinschreibung (z. B. Status quo statt status quo), die Schreibweise von Fremdwörtern (Büro statt Bureau), Getrennt- und Zusammenschreibungen (z. B. infolge statt in folge), das Ausschreiben sämtlicher Zahlen bis inkl. zwölf etc. Ausnahme hiervon sind selbstverständlich Eigen- und Institutionsnamen (z. B. Oesterreichische Nationalbank statt Österreichische Nationalbank). 
