@@ -1,7 +1,7 @@
-# Willkommen beim MRP-Regeln-WiKi
+# Leitfaden Edition Ministerratsprotokolle
 
-Hierher sollten wir die Regeln, die bisher unter `code` abgelegt waren, übertragen.
+Hierher werden alle Regeln zur Edition Ministerratsprotokolle übertragen.
 
-Probehalber gibt es schon einen Eintrag, zum Evaluieren.
+Die alten Handreichungen im Word-Format werden nicht weitergeführt.
 
 Die Einträge finden sich **rechts** unter `Pages` -->
