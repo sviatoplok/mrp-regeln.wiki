@@ -1,4 +1,5 @@
-> Ah. E. Ich habe den Inhalt dieses Protokolles zur Kenntnis genommen. Franz Joseph. Wien, 22. März 1879.Ah. E. Ich habe den Inhalt dieses Protokolles zur Kenntnis genommen. Franz Joseph. Wien, 22. März 1879. 
+> Ah. E. Ich habe den Inhalt dieses Protokolles zur Kenntnis genommen. Franz Joseph. Wien, 22. März 1879. 
+## Normale Form
 
 Die **normale Form** einer Ah. E. unter einem erhaltenen Protokoll besteht aus vier Teilen:
 
