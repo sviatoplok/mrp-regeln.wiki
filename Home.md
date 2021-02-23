@@ -1,6 +1,6 @@
-# Leitfaden Edition Ministerratsprotokolle
+# "Leitfaden Edition Ministerratsprotokolle"
 
-Hierher werden alle Regeln zur Edition Ministerratsprotokolle übertragen.
+Hierher stehen alle Regeln zur Edition Ministerratsprotokolle.
 
 Die alten Handreichungen im Word-Format werden nicht weitergeführt.
 
