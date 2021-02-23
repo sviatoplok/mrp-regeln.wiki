@@ -1,5 +1,3 @@
-# Auszeichnen
-
 ## Ortsnamen
 
 Ortsnamen in Institutionenbezeichnungen werden nicht als Ortsname ON sondern als Teil der Institutionenbezeichnungen ausgezeichnet.
@@ -8,7 +6,7 @@ Also z. B. wird in Wiener Städtische Versicherung Wien nicht als Ort ausgezeich
 
 EBENSO werden in Bahnlinien die ON nicht als ON ausgezeichnet wie etwa in der Lokalbahn Petrowitz – Karwin weder Petrowitz noch Karwin augezeichnet bzw. indiziert werden.
 
-##Zeitangaben
+## Zeitangaben
 
 1) Wenn im Text eine Zeitangabe wie etwa "vorgestern" auftaucht, bei der das Kalenderdatum ermittelt werden kann, wird händisch das Datum im ISO-Format in doppelten geschweiften Klammern eingefügt, um es später strukturiert verwenden zu können:
 > Der Minister für Kultus und Unterricht stellt fest, dass er dem Ministerpräsidenten schon am Donnerstag`{{1918-10-24}}` seine Demission angemeldet habe.
