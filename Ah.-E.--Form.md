@@ -1,14 +1,16 @@
-> Ah. E. Ich habe den Inhalt dieses Protokolles zur Kenntnis genommen. Franz Joseph. Wien, 22. März 1879. 
-## Normale Form
+## Form (Protokoll erhalten)
 
-Die **normale Form** einer Ah. E. unter einem erhaltenen Protokoll besteht aus vier Teilen:
+### 1. Vier Bestandteile:
 
-**Text/Unterschrift/Ort/Datum** (Monatsname ausgeschrieben).
+`"Ah. E." Text. Unterschrift. Ort, Datum.` (Monatsname ausgeschrieben).
 
-und sieht folgendermaßen aus:
-> Ah. E. Ich habe den Inhalt dieses Protokolles zur Kenntnis genommen. Franz Joseph. Wien, 22. März 1879.
+> > Ah. E. Ich habe den Inhalt dieses Protokolles zur Kenntnis genommen. Franz Joseph. Wien, 22. März 1879.
 
-Dabei gilt es zu berücksichtigen, dass wir nach den Regeln unserer Edition den **Lautbestand erhalten**, wir also unterscheiden, ob es "Protokolles" oder "Protokolls" heißt.
+### 2. Transkription: 
+**Lautbestand erhalten.**
+
+Z. B. unterscheiden, ob es "Protokolles" oder "Protokolls" heißt.
+
 ## Wenn Protokoll fehlt / Ergänzung aus dem Protokollbuch
 Haben wir **nur Tagesordnungen**, ergänzen wir die Ah. E. aus dem Protokollbuch. Die Äußere Form sieht gleich aus, nur steht die Unterschrift in [eckigen Klammern]:
 > Ah. E. Ich habe den Inhalt dieses Protokolles zur Kenntnis genommen. [Franz Joseph.] Wien, 22. März 1879.
@@ -29,11 +31,11 @@ Sollte **nur das Datum fehlen**, ergänzen wir es in [eckigen Klammern], wenn da
 Prot 1: 3. März 1879, Prot 2: -, Prot 3: -, Prol 4: 3. März 1879, so erhalten Prot 2 und 3 in [eckigen Klammern]:
 > Ah. E. Erledigung. [Franz Joseph.] Wien[, 3. März 1881].
 ### Wenn Ort und Datum fehlen
-**Fehlen Ort oder Datum **und lässt er sich nicht mit hoher Wahrscheinlichkeit bestimmen steht an seiner Stelle in kursiver Schrift:
+**Fehlen Ort oder Datum** und lässt er sich nicht mit hoher Wahrscheinlichkeit bestimmen steht an seiner Stelle in kursiver Schrift:
 _Ort/Datum wurden im Protokollbuch nicht verzeichnet_, also:
 > Ah. E. Ich habe den Inhalt dieses Protokolles zur Kenntnis genommen. [Franz Joseph.] _Ort wurden im Protokollbuch nicht verzeichnet,_ 22. März 1879.
 ### Wenn der Wortlaut fehlt
-Sollte der** Ah. E.-Wortlaut fehlen**, wird der volle Text der Ah. E. in [eckingen Klammern] ergänzt:
+Sollte der **Ah. E.-Wortlaut fehlen**, wird der volle Text der Ah. E. in [eckingen Klammern] ergänzt:
 > Ah. E. [Ich habe den Inhalt dieses Protokolles zur Kenntnis genommen. Franz Joseph.] Wien, 22. März 1879.
 ### Wenn alles fehlt
 Sollte **gar kein Hinweis auf eine Ah. E.** vorliegen, schreiben wir in kursiver Schrift:
