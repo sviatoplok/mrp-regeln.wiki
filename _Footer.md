@@ -1,1 +1,1 @@
-wozu ist dieser _footer _gedacht?
+Bitte diesen Leitfaden immer aktuell halten | in der Kürze liegt die Würze.
