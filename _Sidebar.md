@@ -1,1 +1,1 @@
-Da oben sind die ganzen Regeln zu finden ^
+^ Für Liste der Regeln `Pages` klicken ^
