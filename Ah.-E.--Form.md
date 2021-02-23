@@ -1,4 +1,4 @@
-## Form (Protokoll erhalten)
+## Wenn Protokoll erhalten
 
 ### 1. Vier Bestandteile:
 
@@ -23,6 +23,7 @@ Außerden lösen wir alle Abkürzungen immer auf, so wird aus "Erl." "Erledigung
 > Ah. E. Erledigung. [Franz Joseph.] Wien, 17. März 1881.
 
 Hingegen werden Worte wie "detto" oder andere Wiederholungszeichen  wie --"-- als voller Text genommen: "Ich habe den Inhalt dieses Protokolles zur Kenntnis genommen."
+## Wenn im Protokollbuch etwas fehlt
 ### Wenn der Ort fehlt
 Sollte der **Ort** fehlen, wird er in [eckigen Klammern] ergänzt, wenn er relativ sicher ist. Wurden an einem bestimmten Tag mehrere Protokolle in Wien unterfertigt und fehlt bei einem der Ort, so steht z. B.:
 Ah. E. Erledigung. [Franz Joseph. Wien,] 17. März 1881.
